@@ -1,0 +1,34 @@
+<html>
+     <head>
+         <title>JAVA script Events - Textbox - validate</title>
+     </head>
+     <body>
+        <div class="row">
+            <p id="error"></p>
+        </div>
+        <div class="row">
+            <label for="username">Username</label>
+            <input type="text" id="username">
+        </div>
+        <div class="row">
+            <p id="result"></p>
+        </div>
+        <div class="row">
+            <input type="button" value="validate" onclick="validate()">
+        </div>
+     </body>
+     <script>
+           function validate(){
+              var username = document.getElementById('username').value
+
+              if(username == "" || username ==null){
+                 document.getElementById('error').innerHTML = "Please enter value"   
+              }
+              else{
+                 document.getElementById('error').innerHTML =""
+                 document.getElementById('result').innerHTML = username
+              }
+           }
+
+       </script>
+</html>

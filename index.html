@@ -1,0 +1,46 @@
+<html>
+     <head>
+         <title> JAVA SCRIPT LEARING </title>
+     </head>
+     <body>
+         <ul>
+             <li class="active" id="home" onclick="home()"> home </li>
+             <li class="about" id="about" onclick="about()"> about </li>
+             <li class="contact" id="contact" onclick="contact()"> contact us </li>
+         </ul>
+     </body>
+     <style>
+         .active{
+            color : red;
+            
+         }
+         .deactive{
+            color : black;
+         }
+     </style>
+
+     <script>
+        function home(){
+             document.getElementById('home').classList.add("active")
+             document.getElementById('about').classList.remove("active")
+             document.getElementById('contact').classList.remove("active")
+        }
+        
+        function about(){
+            console.log("About is clicked")
+           
+            document.getElementById('about').classList.add("active")
+            document.getElementById('home').classList.remove("active")
+            document.getElementById('contact').classList.remove("active")
+
+        }
+        function contact(){
+            document.getElementById('contact').classList.add("active")
+            document.getElementById('home').classList.remove("active")
+            document.getElementById('about').classList.remove("active")
+        }
+     </script>
+     <!-- <script src="./script/simple-Promise-Learning.js"></script> -->
+
+     
+</html>
